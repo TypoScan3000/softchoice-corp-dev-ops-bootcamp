@@ -44,7 +44,7 @@ Additional Azure Information:
 
 *We recommend using a personal email address when signing up for a Free Azure Account. Free Azure trials are limited to one per organization, if another person at your company already utilized the free Azure trial you may have difficulty signing up.*
 
-**Can I use an exising Azure Subscription I have access to?**
+**Can I use an existing Azure Subscription I have access to?**
 
 *Yes, however you must have Owner rights in the Subscription, and Global Admin rights in the Azure Active Directory Tenant in order to complete the labs. If you are not sure if you have the required permissions we recommend creating a Free Azure Account where you will have these permissions.*
 

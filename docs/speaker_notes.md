@@ -4,7 +4,7 @@
 
 - Review GitHub UI Navigation (Code, Actions, Settings)
 - Review Azure Portal UI Navigation (Cloud Shell)
-- Create Repo from Template (work from your repo, all files including docs, dont need Softchoice repo afterwards)
+- Create Repo from Template (work from your repo, all files including docs, don't need Softchoice repo afterwards)
 - Review Service Principal (what it is, like a service account)
 
 ## Lab 2

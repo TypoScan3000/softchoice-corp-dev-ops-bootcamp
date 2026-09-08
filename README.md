@@ -15,7 +15,7 @@ The pre-requisites lab will walk through getting access to GitHub and Azure
 - GitHub Account
 - Azure Free Account
 
-[**Start Lab 0 - Prerequsites**](docs/lab_0.md)
+[**Start Lab 0 - Prerequisites**](docs/lab_0.md)
 
 ---
 

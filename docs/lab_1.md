@@ -67,7 +67,7 @@ We need to provide our GitHub repo the service principal credentials we just cre
 }
 ```
 
-2. For each property replace _"GUID"_ with the actual guid for the Azure Service Principal. You may notice that property names that GitHub requires do not exactly match the property names that Azure outputed when we created the service principal. This is expected, use the table below to map the property name required by GitHub to the Azure CLI property name that was outputted when the service principal was created.
+2. For each property replace _"GUID"_ with the actual guid for the Azure Service Principal. You may notice that property names that GitHub requires do not exactly match the property names that Azure outputted when we created the service principal. This is expected, use the table below to map the property name required by GitHub to the Azure CLI property name that was outputted when the service principal was created.
 
 | GitHub Property Name | Where do I get it?                           | Az CLI Property Name       |
 | -------------------- | -------------------------------------------- | -------------------------- |

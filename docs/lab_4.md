@@ -32,7 +32,7 @@ New-AzResourceGroupDeployment -ResourceGroupName 'rg-lab-4' -TemplateUri https:/
 
 ## Clean Up Resources
 
-To mimimize billing usage in your subscription we can remove all of the resources we deployed with GitHub Actions by deleting the Resource Group they are held in. From Azure Cloud Shell run the following command:
+To minimize billing usage in your subscription we can remove all of the resources we deployed with GitHub Actions by deleting the Resource Group they are held in. From Azure Cloud Shell run the following command:
 
 ```python
 az group delete --name rg-lab-4
